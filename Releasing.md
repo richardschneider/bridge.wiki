@@ -4,7 +4,7 @@ The current version number is maintained in ``package.json`` and ``bower.json``.
 
     gulp release --type minor
 
-will increase the minor version number, rebuild the ``dist`` folder, commit the changes and create a tag for the version.  This is all done in the local repository.  So make sure you ``push`` to github
+will increase the minor version number, rebuild the ``dist`` folder, commit the changes and create a tag for the version.  This is all done in the local repository.  It then does a ``push`` to github
 
     git push origin master --tags  
 
